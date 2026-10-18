@@ -1,0 +1,21 @@
+{
+  "name": "tripwise",
+  "version": "1.0.0",
+  "description": "TripWise — Smart Travel Planner Full-Stack Application",
+  "main": "server/server.js",
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "start": "cd server && npm install && node server.js",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev"
+  },
+  "keywords": [
+    "travel-planner",
+    "full-stack",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "Shree Hari",
+  "license": "ISC"
+}

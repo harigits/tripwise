@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: tripwise
+    env: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm run start
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: OPENTRIPMAP_API_KEY
+        sync: false
