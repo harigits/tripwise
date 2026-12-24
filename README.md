@@ -1,4 +1,4 @@
-# 🌍 TripWise — Smart Travel Planner
+#  TripWise — Smart Travel Planner
 
 A full-stack travel planning application that helps users explore destinations, view useful details, and create a personal itinerary.
 
